@@ -23,13 +23,34 @@ p,li{line-height:1.6}
 footer{border-top:1px solid #2a2113;padding:32px;margin-top:48px;color:#b8b0a0}
 footer a{color:#b8b0a0;margin-right:16px;text-decoration:none;line-height:2}
 footer a:hover{color:#c8102e}
+
+/* BRL mobile header fix */
+header{flex-wrap:nowrap!important}
+.brl-brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;flex:0 1 auto;min-width:0}
+.brl-brand img{height:64px;width:64px;flex:0 0 auto}
+.brl-word{display:flex;flex-direction:column;line-height:1.15;white-space:nowrap}
+.brl-name{color:#f5efe4;font-weight:800;letter-spacing:2px;font-size:18px}
+.brl-z{color:#c8102e}
+.brl-sub{color:#c9a227;font-weight:700;letter-spacing:5px;font-size:11px}
+.brl-burger{display:none;background:transparent;border:1px solid #2a2113;border-radius:8px;color:#f5efe4;font-size:24px;line-height:1;padding:8px 12px;cursor:pointer;margin-left:auto}
+.brl-nav{display:flex;align-items:center;flex-wrap:nowrap}
+@media(max-width:820px){
+ header{flex-direction:row!important;align-items:center!important;justify-content:space-between!important;padding:12px 16px!important;gap:12px!important;flex-wrap:wrap!important}
+ .brl-brand img{height:64px;width:64px}
+ .brl-name{font-size:15px;letter-spacing:1.5px}
+ .brl-sub{font-size:9px;letter-spacing:4px}
+ .brl-burger{display:block}
+ .brl-nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0!important;border-top:1px solid #2a2113;padding-top:8px}
+ .brl-nav.open{display:flex}
+ .brl-nav a{margin:0!important;padding:12px 4px;border-bottom:1px solid #2a2113}
+}
 </style>
 <link rel="icon" type="image/svg+xml" href="logo-brl.svg">
 </head>
 <body>
 <header>
-<a href="index.html"><img src="logo-brl.svg" alt="Black Roze Logistics" style="height:64px;width:auto;"></a>
-<nav>
+<a href="index.html" class="brl-brand"><img src="logo-brl.svg" alt="Black Roze Logistics"><span class="brl-word"><span class="brl-name">BLACK RO<span class="brl-z">Z</span>E</span><span class="brl-sub">LOGISTICS</span></span></a><button class="brl-burger" aria-label="Menu" aria-expanded="false" onclick="var n=this.nextElementSibling;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">&#9776;</button>
+<nav class="brl-nav">
 <a href="index.html">Home</a>
 <a href="services.html" class="active">Services</a>
 <a href="shippers.html">Shippers</a>

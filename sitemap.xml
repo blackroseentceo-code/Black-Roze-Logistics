@@ -20,4 +20,24 @@
     <loc>https://blackrozelogistics.com/carriers.html</loc>
     <priority>0.80</priority>
   </url>
+  <url>
+    <loc>https://blackrozelogistics.com/aboutus.html</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://blackrozelogistics.com/authority.html</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://blackrozelogistics.com/faqpage.html</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://blackrozelogistics.com/contact.html</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://blackrozelogistics.com/privacy.html</loc>
+    <priority>0.80</priority>
+  </url>
 </urlset>
